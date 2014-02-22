@@ -1,1 +1,1 @@
-Welcome to the website wiki!
+Content Models - https://docs.google.com/document/d/1NQy5c2_ywua6ovaMkTVQtr3S8YELQswekBVBDdUibNE/edit
