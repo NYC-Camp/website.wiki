@@ -103,5 +103,5 @@ If your machine is suspended and you would like to resume run:
 
     vagrant resume
 
-More useful Vagrant commands can be found [here](http://docs.vagrantup.com/v2/cli/index.html).
-More useful Terminatur commands can be found [here](https://github.com/kalamuna/terminatur#some-more-indepth-things).
+* More useful Vagrant commands can be found [here](http://docs.vagrantup.com/v2/cli/index.html).
+* More useful Terminatur commands can be found [here](https://github.com/kalamuna/terminatur#some-more-indepth-things).
