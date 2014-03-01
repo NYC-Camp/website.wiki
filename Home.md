@@ -38,4 +38,6 @@ If you are just getting setup, then you'll probably want to checkout [[Setting u
 
 If you are already setup, please review [[our git workflow|Pantheon---Github-Workflow]].
 
+If you need to sync up your local database, please see the [[Syncing your local database page|Syncing-your-local-database]].
+
 Please also checkout [[our 2014 roadmap post-camp|NYC-Camp-2014-website-Roadmap]].
