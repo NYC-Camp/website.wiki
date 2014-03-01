@@ -130,3 +130,20 @@ On future runs of `vagrant up`, the packaged box will be cached on your local ma
 If the virtual machine has been destroyed with `vagrant destroy`, it will need to download all of the package data again (just like the first run of `vagrant up`.
 
 To re-run the provisioning script at any point in the future, use `vagrant provision`. This will update all the software but likely not need to download anything large. You should try to run this periodically to ensure all your software is up-to-date.
+
+### Troubleshooting Kalastack
+
+If you run into any problems with these steps, try:
+
+    vagrant provision
+
+In case vagrant provision doesn’t work, try to halt your vagrant machine and provision it with the `--provision` flag:
+
+    vagrant halt
+    vagrant up --provision
+
+If you really can’t move forward, try:
+
+    vagrant destroy
+    vagrant up
+
