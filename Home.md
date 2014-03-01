@@ -11,7 +11,7 @@ We have a few bots in the channel:
 * [Druplicon](https://drupal.org/project/bot) 
 * [githubbot](http://hubot.github.com/) - joins/leaves the channel to post notifications on commits and pull requests.
 
-We also have a general email for the team: team@nyccamp.org
+We also have an email for the team: team@nyccamp.org
 
 Issues are tracked on GitHub at http://github.com/NYC-Camp/website/issues. 
 
