@@ -8,3 +8,12 @@ To streamline the development process we use several utilities to handle most of
 ## Vagrant setup (only if you have Pantheon access)
 
 [[Please see the Vagrant setup page for more details|Vagrant-setup]]
+
+## Pantheon Access
+
+To be granted access to Pantheon from one of the members of the team, you will need to do:
+
+1. Create account - https://dashboard.getpantheon.com/register
+2. Email webadmin@nyccamp.org for access, include your pantheon account email and subject “Access to ‘nyccamp2014’ project”.
+
+**Please note, access to Pantheon is not required and is not granted to everyone.**
