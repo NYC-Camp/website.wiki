@@ -11,6 +11,8 @@ We have a few bots in the channel:
 * [Druplicon](https://drupal.org/project/bot) 
 * [githubbot](http://hubot.github.com/) - joins/leaves the channel to post notifications on commits and pull requests.
 
+We also have a general email for the team: team@nyccamp.org
+
 Issues are tracked on GitHub at http://github.com/NYC-Camp/website/issues. 
 
 We also use a PM tool called Trello. For 2014, this is: https://trello.com/b/ddrb1mw7/website-development. If you wish to get more involved beyond the github issue queue, then you can request access to Trello by contacting @mirie (mai on IRC).
