@@ -1,11 +1,11 @@
 From time to time, you will probably need to sync up your local database with the live database. It is important to sanitize the DB when syncing to avoid grabbing real email addresses and passwords of users.
 
-## Updating your local database if you do **NOT** have access to Pantheon
+### Updating your local database if you do **NOT** have access to Pantheon
 
 @TODO
 If you do not have access to Pantheon, you can grab a sanitized backup of the database by....
 
-## Updating your local database if you **DO** have access to Pantheon
+### Updating your local database if you **DO** have access to Pantheon
 
 There’s an easy way to do this for those using the vagrant (Kalastack) setup or a non-vagrant setup.
 
