@@ -188,13 +188,12 @@ Once you’ve logged into your vagrant box (`vagrant ssh`), you can log in to My
 
 The word “password” is the password. ;) 
 
-For Sequel Pro users, the login is:
+For Sequel Pro users, under the SSH settings, the login info is:
 
-Name: Kalabox
-MySQL Host: 127.0.0.1
-Username: root
-Password: password
-SSH Host: kala
-SSH User: vagrant
-SSH Key: ~/.vagrant.d/insecure_private_key
-
+    Name: Kalabox
+    MySQL Host: 127.0.0.1
+    Username: root
+    Password: password
+    SSH Host: kala
+    SSH User: vagrant
+    SSH Key: ~/.vagrant.d/insecure_private_key
