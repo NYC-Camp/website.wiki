@@ -16,11 +16,22 @@ This code is continuously mirrored to Pantheon with http://hubdrop.io, managed b
 
 You must first Fork this repo before continuing forward. Please see: [[Setting up your Local Dev Environment|Setting-up-your-Local-Dev-Environment]] and/or [[Vagrant setup|Vagrant-setup]] to get started.
 
-### GitHub Pull Request (PR) /Code Review
+### Git Workflow: Pull Request (PR) and Code Reviews
 
-**Step 1:** Create a new branch within your fork off of `master`.
+**Step 1:** Fetch upstream changes
 
-**Step 2:** Once you’ve completed work on your fork and are ready to contribute it back, add a Pull Request on GitHub in order to have another team member review your code. First push your "feature" branch to your forked repo. Github has recently added a green colored “Compare & pull request” button on your repository's web page, which makes things simpler.
+    git checkout master  
+    git fetch origin
+    git fetch upstream
+    git merge upstream/master
+
+**Step 2:** Create a new branch within your fork off of `master`.
+
+    git checkout -b YOUR_FEATURE_BRANCH_NAME
+
+**Step 3:** Once you’ve completed work on your fork and are ready to contribute it back, add a Pull Request on GitHub in order to have another team member review your code. First push your "feature" branch to your forked repo. Github has recently added a green colored “Compare & pull request” button on your repository's web page, which makes things simpler.
+
+    git push origin YOUR_FEATURE_BRANCH_NAME
 
 1. Go to: https://github.com/YOUR_GITHUB_USERNAME/nyccamp2014
 2. You should see your newly pushed branch and the “Compare & pull request” button. Go ahead and click that.
@@ -32,13 +43,13 @@ If on the next screen, you see: `This pull request can be automatically merged` 
 
 That would defeat the whole purpose of peer review. A team member will merge your pull request after it has been reviewed. You **MUST** have someone other than _yourself_ review your PR/code, and once approved, they will merge your PR into the main NYC-Camp/website repo.
 
-**Step 3:** When you submit a PR, please check in the channel and watch for comment notifications from Github and/or the channel.
+**Step 4:** When you submit a PR, please check in the channel and watch for comment notifications from Github and/or the channel.
 
-**Step 4:** Assuming your work on your fork is both code perfect and user experience perfect, you are done with the fork and can, your time permitting, go on to a new feature and a new feature branch.
+**Step 5:** Assuming your work on your fork is both code perfect and user experience perfect, you are done with the fork and can, your time permitting, go on to a new feature and a new feature branch.
 
-**Step 5:** If you receive feedback on your PR, you can update it by simply pushing new commits to your feature branch on your forked repo. Your new commits will be added to your PR.
+**Step 6:** If you receive feedback on your PR, you can update it by simply pushing new commits to your feature branch on your forked repo. Your new commits will be added to your PR.
 
-**Step 6:** Once merged, your branch may be deleted.
+**Step 7:** Once merged, your branch may be deleted
 
 ### Deploy to Test, then Live
 
