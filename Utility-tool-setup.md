@@ -1,6 +1,6 @@
 ### Install drush:
 
-To read more about drush, please see: https://drupal.org/project/drush and http://drush.ws/
+To read more about drush, please see: https://drupal.org/project/drush and http://drush.ws/. Note: you will **not** need to do this if you use the [[kalastack|Vagrant-setup]].
 
 Make sure the /usr/share/php folder is available for our drush lib.
 
@@ -26,7 +26,9 @@ Confirm drush 6.x is installed
 
 ### Install Terminus:
 
-Terminus allows you to do anything you can in the Pantheon dashboard from command line. If you have access to Pantheon, this installation is **REQUIRED**. This is because it allows you to authenticate in order to grab a sanitized database. To read more about Terminus, please see: https://www.getpantheon.com/blog/terminus-pantheon-cli and https://github.com/pantheon-systems/terminus.
+Terminus allows you to do anything you can in the Pantheon dashboard from command line. If you have access to Pantheon, this installation is **REQUIRED**. This is because it allows you to authenticate in order to grab a sanitized database. Note: you will **not** need to do this if you use the [[kalastack|Vagrant-setup]].
+
+To read more about Terminus, please see: https://www.getpantheon.com/blog/terminus-pantheon-cli and https://github.com/pantheon-systems/terminus.
 
 ### Steps
 Make sure we have a ${HOME}/.drush directory
