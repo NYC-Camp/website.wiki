@@ -92,3 +92,41 @@ Vagrant is a modern solution to all of these problems. While not strictly requir
 
 See: [Hashimoto, Mitchell (2013-05-30). Vagrant: Up and Running (Kindle Locations 194-209). O'Reilly Media. Kindle Edition.](http://www.amazon.com/Vagrant-Up-Running-Mitchell-Hashimoto/dp/1449335837)
 
+### Vagrant using Kalastack
+
+In order to standardize our development environments across our team we will be utilizing [Kalastack](https://github.com/kalamuna/kalastack) by [Kalamuna](http://www.kalamuna.com/). Kalastack is a preconfigured LEMP stack for Drupal development that leverages Vagrant (see above) and [Puppet](http://puppetlabs.com/). Kalastack was engineered to work seamlessly with [Pantheon](https://www.getpantheon.com/). 
+
+**Step 1:** Install Vagrant (you are going to need at least version 1.3.5)
+
+Follow the steps outlined on: http://www.vagrantup.com/downloads.html
+
+**Step 2:** Install VirtualBox (you are going to need at least version 4.2.18)
+
+Follow the steps outlined on: https://www.virtualbox.org/wiki/Downloads
+
+**Step 3:** Clone Kalastack (*important:* don’t download from the website, use git clone)  
+
+Clone the kalastack repo into a directory of your choosing (your home directory is fine, you don’t need to place it in the same directory as the root for your websites).
+ 
+    git clone git://github.com/kalamuna/kalastack.git
+    cd kalastack
+
+**Step 4:** Recompile the vagrant plugin
+
+    vagrant plugin install vagrant-hostsupdater
+
+**Step 5:** Start up your virtual machine 
+
+    vagrant up
+
+During this process, you will be prompted for your admin password (password for your computer). This process takes a good bit of time the very first time you `vagrant up` because a packaged box containing a virtual machine is downloaded to your local machine and cached for future use.
+
+After this box is downloaded, it begins to boot as a sandboxed virtual machine using VirtualBox. Once booted, it runs the provisioning script included with kalastack. This initiates the download and installation of packages on the new virtual machine.
+
+The time for all of this to happen depends a lot on the speed of your Internet connection.
+
+On future runs of `vagrant up`, the packaged box will be cached on your local machine and Vagrant will only need to boot the virtual OS, which should happen in about 30 seconds.
+
+If the virtual machine has been destroyed with `vagrant destroy`, it will need to download all of the package data again (just like the first run of `vagrant up`.
+
+To re-run the provisioning script at any point in the future, use `vagrant provision`. This will update all the software but likely not need to download anything large. You should try to run this periodically to ensure all your software is up-to-date.
