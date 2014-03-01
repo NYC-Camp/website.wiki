@@ -28,5 +28,5 @@ To be granted access to Pantheon from one of the members of the team, you will n
 
 You will need to clone this repo locally. 
 
-** If you have access to Pantheon:**
+**If you have access to Pantheon:**
 Do NOT clone the pantheon repo (or push to the pantheon repo). You will *NOT* need to add remotes for the Pantheon repo thanks to hubdrop.
