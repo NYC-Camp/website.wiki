@@ -21,7 +21,7 @@ We also use a PM tool called Trello. For 2014, this is: https://trello.com/b/ddr
 
 ### Good Rule of Thumb
 
-There are already a lot of good resources online documentation agile open source distributed development converging on best practices. Although you may find local development hasn’t necessarily gained universal traction, it has generally helped to bring about more agreement over best practices. 
+There are already a lot of good resources and documentation online, with agile open source distributed development converging on best practices. Although you may find local development hasn’t necessarily gained universal traction, it has generally helped to bring about more agreement over best practices. 
 
 If there’s one underlying principle here it’s good communication and good code should go hand in hand.  A good rule of thumb for developers to follow is, whatever project you are working on, be logged into its respective channel when you are working on it. So don't be shy, join the #nyccamp channel :D
 
