@@ -75,3 +75,33 @@ If you really can’t move forward, try:
 
     vagrant destroy
     vagrant up
+
+
+### 
+
+
+
+
+### Basic Vagrant Commands
+
+To shutdown your machine run:
+
+    vagrant halt
+
+To start up your machine, navigate to your kalastack directory (where the Vagrantfile exists) and run:
+
+    vagrant up  
+
+If you’re machine is already up and you would like to restart it run:
+
+    vagrant reload
+
+If you would like to suspend your machine and save it at an exact “point-in-time state” run:
+    vagrant suspend
+
+If your machine is suspended and you would like to resume run:
+
+    vagrant resume
+
+More useful Vagrant commands can be found [here](http://docs.vagrantup.com/v2/cli/index.html).
+More useful Terminatur commands can be found [here](https://github.com/kalamuna/terminatur#some-more-indepth-things).
