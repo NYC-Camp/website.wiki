@@ -1,8 +1,8 @@
-Welcome!
+# Welcome!
 
 Please see README.md for a quick overview on our git workflow.
 
-# Team Communications
+## Team Communications
 
 Join us in #nyccamp on IRC to chat about NYC Camp. Please join and stay awhile -- there's a lot of important notifications and communications happening in the channel :)
 
