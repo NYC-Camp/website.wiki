@@ -29,3 +29,9 @@ Another more specific example of this would be: When you add a pull request, che
 
 ### Email
 We also have an email for the team: team@nyccamp.org
+
+### Getting started
+
+Please see the [wiki pages](https://github.com/NYC-Camp/website/wiki/_pages).
+
+If you are just getting setup, then you'll probably want to checkout [[Setting up your Local Dev Environment|Setting-up-your-Local-Dev-Environment]].
