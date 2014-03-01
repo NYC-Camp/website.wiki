@@ -1,3 +1,5 @@
+Welcome!
+
 Please see README.md for a quick overview on our git workflow.
 
 # Team Communications
