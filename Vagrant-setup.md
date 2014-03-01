@@ -1,4 +1,6 @@
-## Background (Why Vagrant?)
+## Background: Excerpt from the book "Vagrant: Up and Running" by Mitchell Hashimoto.
+
+### Why Vagrant?
 
 In order to understand the need for a tool like Vagrant, it is important to understand the old ways that Vagrant is trying to replace. Prior to Vagrant, the preferred method of working on a web application was to install and configure all the software you needed (e.g., Apache, MySQL, RabbitMQ, etc.) locally on your development machine. 
 
@@ -19,7 +21,7 @@ The various combinations of these technologies that may be used quickly becomes 
 
 Vagrant is a modern solution to all of these problems. While not strictly required, Vagrant encourages automation to set up your development environments using shell scripts or configuration management software. Vagrant allows you to work with the same operating system that is running in production, whether your physical development machine is running Linux, Mac OS X, or Windows. Because Vagrant puts your development environment into a virtual machine, working with multiple projects is easy, because each project just get its own virtual machine. Finally, working with a team is easier than ever, since you can share the virtual machine image. And bringing a new team member on board is as simple as telling them to build their Vagrant machine with a single command.
 
-See: [Hashimoto, Mitchell (2013-05-30). Vagrant: Up and Running (Kindle Locations 194-209). O'Reilly Media. Kindle Edition.](http://www.amazon.com/Vagrant-Up-Running-Mitchell-Hashimoto/dp/1449335837)
+#### See: [Hashimoto, Mitchell (2013-05-30). Vagrant: Up and Running (Kindle Locations 194-209). O'Reilly Media. Kindle Edition.](http://www.amazon.com/Vagrant-Up-Running-Mitchell-Hashimoto/dp/1449335837)
 
 ## Vagrant using Kalastack
 
