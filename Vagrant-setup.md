@@ -179,3 +179,22 @@ Add to /etc/hosts on your host computer: `1.3.3.7 nyccamp2014.kala`
 **Step 8:** Celebrate! 
 
 You should now be able to navigate to http://nyccamp2014.kala in your browser! Success!
+
+### Other Tips
+
+Once you’ve logged into your vagrant box (`vagrant ssh`), you can log in to MySQL with
+
+    mysql -u root -ppassword
+
+The word “password” is the password. ;) 
+
+For Sequel Pro users, the login is:
+
+Name: Kalabox
+MySQL Host: 127.0.0.1
+Username: root
+Password: password
+SSH Host: kala
+SSH User: vagrant
+SSH Key: ~/.vagrant.d/insecure_private_key
+
