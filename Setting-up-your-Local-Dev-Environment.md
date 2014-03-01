@@ -29,7 +29,7 @@ Confirm drush 6.x is installed
 
 ## Install Terminus
 
-Terminus allows you to do anything you can in the Pantheon dashboard from command line. If you have access to Pantheon, this installation is *required*. This is because it allows you to authenticate in order to grab a sanitized database. To read more about Terminus, please see: https://www.getpantheon.com/blog/terminus-pantheon-cli and https://github.com/pantheon-systems/terminus.
+Terminus allows you to do anything you can in the Pantheon dashboard from command line. If you have access to Pantheon, this installation is **REQUIRED**. This is because it allows you to authenticate in order to grab a sanitized database. To read more about Terminus, please see: https://www.getpantheon.com/blog/terminus-pantheon-cli and https://github.com/pantheon-systems/terminus.
 
 ### Steps
 Make sure we have a ${HOME}/.drush directory
@@ -50,7 +50,7 @@ Confirm Terminus is installed for drush
 
 ## Install Pandarus
 
-Pandarus gives us the ability to sync your local database with the latest _sanitized_ database. If you have access to Pantheon, this installation is *required*. We value the security of our user accounts and we must all be working with a sanitized database locally (See https://github.com/NYC-Camp/website/issues/34 for the discussion). To read more about Pandarus, please see: https://drupal.org/project/Pandarus.
+Pandarus gives us the ability to sync your local database with the latest _sanitized_ database. If you have access to Pantheon, this installation is **REQUIRED**. We value the security of our user accounts and we must all be working with a sanitized database locally (See https://github.com/NYC-Camp/website/issues/34 for the discussion). To read more about Pandarus, please see: https://drupal.org/project/Pandarus.
 
 Fetch the pandarus.drush.inc & sync.sql.pan.inc which are required for Pandarus to function
 
