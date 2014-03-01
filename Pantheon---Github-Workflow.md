@@ -28,7 +28,7 @@ You must first Fork this repo before continuing forward. Please see: [[Setting u
 4. Tag others in your PR on Github for code review by using ('@' + github handle) and/or email team@nyccamp.org after you click the Send pull request button.
 5. Click the Send pull request button
 
-If on the next screen, you see: This pull request can be automatically merged and a “Merge pull request” button, **DO NOT** click that button. 
+If on the next screen, you see: `This pull request can be automatically merged` and a “Merge pull request” button, **DO NOT** click that button. 
 
 That would defeat the whole purpose of peer review. A team member will merge your pull request after it has been reviewed. You **MUST** have someone other than _yourself_ review your PR/code, and once approved, they will merge your PR into the main NYC-Camp/website repo.
 
