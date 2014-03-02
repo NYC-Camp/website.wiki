@@ -1,6 +1,6 @@
-## Background: Excerpt from the book "Vagrant: Up and Running" by Mitchell Hashimoto.
+### Background: Excerpt from the book "Vagrant: Up and Running" by Mitchell Hashimoto.
 
-### Why Vagrant?
+#### Why Vagrant?
 
 In order to understand the need for a tool like Vagrant, it is important to understand the old ways that Vagrant is trying to replace. Prior to Vagrant, the preferred method of working on a web application was to install and configure all the software you needed (e.g., Apache, MySQL, RabbitMQ, etc.) locally on your development machine. 
 
