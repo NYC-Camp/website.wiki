@@ -4,7 +4,7 @@ This is now the canonical source of documentation for the NYCCamp.org project.  
 
 ## Team Communications
 
-Join us in <a href="irc://chat.freenode.net:7000/nyccamp>#nyccamp</a> on freenode.net's IRC to chat about NYC Camp. Please join and stay awhile -- there's a lot of important notifications and communications happening in the channel :)
+Join us in <a href="irc://chat.freenode.net:7000/nyccamp">#nyccamp</a> on freenode.net's IRC to chat about NYC Camp. Please join and stay awhile -- there's a lot of important notifications and communications happening in the channel :)
 
 ### We have a few bots in the channel: 
 * [rule32](https://github.com/ProgVal/Limnoria)
