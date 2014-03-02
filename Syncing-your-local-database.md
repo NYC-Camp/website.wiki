@@ -18,7 +18,7 @@ To start, you will need to have the following:
 
 Terminus is used to authenticate using your Pantheon dashboard email and password to gain access to the db dumps.
 
-Pandarus provides the `pan-sql-sync` (with the `--sanitize flag` ← this is very important!!!)
+Pandarus provides the `drush pan-sql-sync` (with the `--sanitize` option ← this is very important!!!)
 
 For more information on how to set these tools up, please see the [[Utility-tool-setup page|Utility-tool-setup]].
 
@@ -42,10 +42,6 @@ Enter in your Pantheon dashboard password (and email if prompted for it)
 
 ### Troubleshooting
 
-> If you have multiple Pantheon accounts (for example, you have a work account and a separate account for nyccamp)
-
-When doing drush pauth, you might be repeatedly prompted for the password for the undesired email. It won’t matter if you logout. This is because there is a cache file for your email -- see:  .drush/cache/pantheon-persist/terminus-last-email.cache
-
 > mysqldump: Can't create/write to file /srv/bindlings/xxxxx/tmp/pantheon.sql
 
 This is most likely an issue with the version of drush. Try checking out the remotes/origin/6.x drush branch:
@@ -57,8 +53,8 @@ To view all of the branches for drush:
 
 > Can’t connect to MYSQL server on dbserver.live.xxxxxx
 
-There might be a problem with your drush pantheon aliases. Double check that you have the latest version of the aliases → Download your aliases from your Pantheon dashboard.
+There might be a problem with your drush pantheon aliases. Double check that you have the latest version of the aliases → Download your aliases from your Pantheon dashboard with the `drush paliases` command.
 
 > Drush needs to download a library from http://download.pear.php.net/package/Console_Table-1 
 	
-To properly install this library, the easiest way is to do: `sudo drush --version`. You need to use `sudo` because what happened is that drush tried to download this dependency but was unable to due to permissions.
+To properly install this library, the easiest way is to do: `sudo drush --version`. You need to use `sudo` because what happened is that drush tries to download this dependency but is unable to due to directory permissions.
