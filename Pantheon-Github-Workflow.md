@@ -30,9 +30,9 @@ You must first Fork this repo before continuing forward. Please see: [[Setting u
 
   ````sh
   $ git clone github@github.com:YOURUSERNAME/website.git
-  $ git checkout -b my-feature
-  Switched to a new branch 'my-feature'
-  $ git push --set-upstream origin my-feature
+  $ git checkout -b your-initial-my-feature
+  # Switched to a new branch 'your-initial-my-feature'
+  $ git push --set-upstream origin your-initial-my-feature
   ````
 
 **Step 3:** Edit, commit, and push code. 
@@ -46,14 +46,14 @@ You must first Fork this repo before continuing forward. Please see: [[Setting u
   ````
 
 **Step 4:**
-  Once you’ve completed work on a certain feature or change, and are ready to contribute it back, add a Pull Request on GitHub. 
+  Once you've completed work on a certain feature or change, and are ready to contribute it back, add a Pull Request on GitHub. 
 
 You can do this from your own Fork's repo page or from the main github repo: [https://github.com/NYC-Camp/website](https://github.com/NYC-Camp/website). It is less clicks from your Fork's page.
 
 Here is how to do it from your fork:
 
 1. Go to: [https://github.com/YOURUSERNAME/website](https://github.com/YOURUSERNAME/website)
-2. Use the branch selector to choose your `my-feature` branch.
+2. Use the branch selector to choose your `your-initial-my-feature` branch.
 3. Click the green "Compare, Review, & Create Pull Request" button on the top right of the page: ![Compare and Create Pull Request](http://i.imgur.com/SnFoA0c.png).
 4. Quickly review your changes on the next page, and click the big green "Create Pull Request" button. Any future commits will go into the Pull Request module so you don't have to have perfect code yet.
 5. Tag others in your PR on Github for code review by using ('@' + github handle) and/or email team@nyccamp.org after you click the Send pull request button.
@@ -68,7 +68,7 @@ If you receive feedback on your PR, you can update it by simply pushing new comm
 
 **Step 7:** Peer review and merge.
 
-Another developer will review your code and click "Merge Pull Request". Once merged, you can delete your `my-feature` branch.
+Another developer will review your code and click "Merge Pull Request". Once merged, you can delete your `your-initial-my-feature` branch.
 
 ### Deploy to Test, then Live
 
