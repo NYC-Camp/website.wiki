@@ -1,10 +1,10 @@
 # Welcome!
 
-This is now the canonical source of documentation for the NYCCamp.org project.  Please feel free to update this wiki when needed. "BE BOLD!"(tm)
+This is now the canonical source of documentation for the NYCCamp.org project.  Please feel free to update this wiki when needed. "**BE BOLD!**"(tm)
 
 ## Team Communications
 
-Join us in #nyccamp on IRC to chat about NYC Camp. Please join and stay awhile -- there's a lot of important notifications and communications happening in the channel :)
+Join us in <a href="irc://chat.freenode.net:7000/nyccamp>#nyccamp</a> on freenode.net's IRC to chat about NYC Camp. Please join and stay awhile -- there's a lot of important notifications and communications happening in the channel :)
 
 ### We have a few bots in the channel: 
 * [rule32](https://github.com/ProgVal/Limnoria)
@@ -21,7 +21,7 @@ We also use a PM tool called Trello. For 2014, this is: https://trello.com/b/ddr
 
 ### Good Rule of Thumb
 
-There are already a lot of good resources and documentation online, with agile open source distributed development converging on best practices. Although you may find local development hasn’t necessarily gained universal traction, it has generally helped to bring about more agreement over best practices. 
+There are already a lot of good resources and documentation online, with agile open source distributed development converging on best practices. Although you may find local development hasn't necessarily gained universal traction, it has generally helped to bring about more agreement over best practices. 
 
 If there’s one underlying principle here it’s good communication and good code should go hand in hand.  A good rule of thumb for developers to follow is, whatever project you are working on, be logged into its respective channel when you are working on it. So don't be shy, join the #nyccamp channel :D
 
