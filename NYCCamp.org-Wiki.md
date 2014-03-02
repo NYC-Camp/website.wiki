@@ -1,6 +1,6 @@
 # Welcome!
 
-Please see README.md for a quick overview on our git workflow.
+This is now the canonical source of documentation for the NYCCamp.org project.  Please feel free to update this wiki when needed. "BE BOLD!"(tm)
 
 ## Team Communications
 
@@ -9,7 +9,7 @@ Join us in #nyccamp on IRC to chat about NYC Camp. Please join and stay awhile -
 ### We have a few bots in the channel: 
 * [rule32](https://github.com/ProgVal/Limnoria)
 * [Druplicon](https://drupal.org/project/bot) 
-* [githubbot](http://hubot.github.com/) - joins/leaves the channel to post notifications on commits and pull requests.
+* [githubbot](http://hubot.github.com/) - joins/leaves the channel to post notifications on commits and pull requests.  Configured as a webhook service on github.com.
 
 ### Issue tracking
 
@@ -28,11 +28,12 @@ If there’s one underlying principle here it’s good communication and good co
 Another more specific example of this would be: When you add a pull request, check in the channel or watch for comment notifications from Github and/or the channel. Also, be sure to include in your issue or pull request any names (you can use '@' + github handle, example: @mirie) of people you would like to specifically involve in the discussion/feedback.
 
 ### Email
+
 We also have an email for the team: team@nyccamp.org
 
-### Getting started
+@TODO: How to get on this list?
 
-Please see the [wiki pages](https://github.com/NYC-Camp/website/wiki/_pages).
+### Getting started
 
 If you are just getting setup, then you'll probably want to checkout [[Setting up your Local Dev Environment|Setting-up-your-Local-Dev-Environment]].
 
