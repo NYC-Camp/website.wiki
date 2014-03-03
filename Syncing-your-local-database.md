@@ -30,7 +30,7 @@ To sync up a freshly sanitized db, run the following in the docroot of your nycc
 
 Make sure you’re in your root directory (/var/www/nyccamp2014)
 
-**Step 1:** Authenticate with Pantheon: 
+**Step 1:** Authenticate with Pantheon: (if you're using multiple pantheon accounts, include the email with the below command. i.e drush pauth team@nyccamp.org)
 
     drush pauth
 
