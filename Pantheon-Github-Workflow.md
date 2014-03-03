@@ -26,7 +26,7 @@ You must first Fork this repo before continuing forward. Please see: [[Setting u
 
 **Step 2:** Clone your fork to your local machine, and create a new branch from `master`.
 
-  This assumes you have Git installed. A branch will keep your changes grouped together and allow you to work on multiple pull requests at once.  Pick a short and descriptive name like `my-feature`.  Push this branch now and set the upstream so that subsequent `git push` calls know where to go.
+  This assumes you have Git installed. A branch will keep your changes grouped together and allow you to work on multiple pull requests at once.  Pick a short and descriptive name like `your-initial-my-feature`.  Push this branch now and set the upstream so that subsequent `git push` calls know where to go.
 
   ````sh
   $ git clone github@github.com:YOURUSERNAME/website.git
