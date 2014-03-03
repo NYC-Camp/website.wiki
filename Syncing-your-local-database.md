@@ -30,11 +30,11 @@ To sync up a freshly sanitized db, run the following in the docroot of your nycc
 
 Make sure you’re in your root directory (/var/www/nyccamp2014)
 
-**Step 1:** Authenticate with Pantheon: (if you're using multiple pantheon accounts, include the email with the below command. i.e drush pauth team@nyccamp.org)
+**Step 1:** Authenticate with Pantheon: (If you're using multiple pantheon accounts, include the email with the below command. i.e drush pauth email@somedomain.com)
 
     drush pauth
 
-Enter in your Pantheon dashboard password (and email if prompted for it)
+Enter in your Pantheon dashboard password
 
 **Step 2:** Update your local db with the sanitized version of the production db
 
