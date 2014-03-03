@@ -31,7 +31,7 @@ You must first Fork this repo before continuing forward. Please see: [[Setting u
   ````sh
   $ git clone github@github.com:YOURUSERNAME/website.git
   $ git checkout -b your-initial-my-feature
-  # Switched to a new branch 'your-initial-my-feature'
+  Switched to a new branch 'your-initial-my-feature'
   $ git push --set-upstream origin your-initial-my-feature
   ````
 
