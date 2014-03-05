@@ -37,7 +37,7 @@ We also have an email for the team: team@nyccamp.org
 
 If you are just getting setup, then you'll probably want to checkout [[Setting up your Local Dev Environment|Setting-up-your-Local-Dev-Environment]].
 
-If you are already setup, please review [[our git workflow|Pantheon---Github-Workflow]].
+If you are already setup, please review [[our git workflow|Pantheon-Github-Workflow]].
 
 If you need to sync up your local database, please see the [[Syncing your local database page|Syncing-your-local-database]].
 
