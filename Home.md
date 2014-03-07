@@ -8,6 +8,8 @@ Join us in <a href="irc://chat.freenode.net:7000/nyccamp">#nyccamp</a> on freeno
 
 We have a weekly sprint, Thursday night from 7-11 pm EST.
 
+<a target="_blank" href="https://www.google.com/calendar/event?action=TEMPLATE&tmeid=XzZ0MjNhZTloNmdxazhiYTE2OHEzY2I5azhwMWsyYmEyNnQwajBiYTM4OHAzMGhhMTc0cTQ4aDFnNjRfMjAxNDAzMDdUMDAwMDAwWiBtYWkuaXJpZUBt&tmsrc=mai.irie%40gmail.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_en.gif"></a>
+
 ### We have a few bots in the channel: 
 * [rule32](https://github.com/ProgVal/Limnoria)
 * [Druplicon](https://drupal.org/project/bot) 
