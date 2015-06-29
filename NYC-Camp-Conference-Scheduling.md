@@ -28,7 +28,7 @@ The overall architecture involves the Content Types listed below.
 
 The above Scheduling Components can pretty much all be setup/managed from this page in order to create all of the Schedule Slots that are needed for a given conference each year:
 
-* http://www.nyccamp.org/admin/dashboard/schedule-components
+* http://www.nyccamp.org/admin/dashboard (see Scheduling Tools menu options)
 
 ### Scheduling
 
