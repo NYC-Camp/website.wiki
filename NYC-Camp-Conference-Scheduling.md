@@ -1,4 +1,4 @@
-This page is intended to provide a brief outline/documentation relating to the changes to the scheduling tools that we setup for the NYC Camp COD site.
+This page is intended to provide a brief outline/documentation relating to the changes to the scheduling tools that we setup for the NYC Camp site.
 
 ### Schedule Components
 
@@ -6,11 +6,11 @@ The scheduling architecture revolves around Schedule Slots, which are stitched t
 
 The overall architecture involves the Content Types listed below.
 
-* **Conference**: This is the top level content for the overall annual conference (e.g., NYC Camp 2012, 2013, 2014, etc.).
+* **Conference**: This is the top level content for the overall annual conference (e.g., NYC Camp 2012, 2013, 2014, 2015 etc.).
 
-* **Conference Day:** This is the day of a conference and include both a title (e.g, Training Day) and a date (e.g., Thu Apr 10/14)/
+* **Conference Day:** This is the day of a conference and include both a title (e.g, Training Day) and a date (e.g., Thu Jul 16/14)/
 
-* **Events:** The various act which occur
+* **Events:** The various events which occur during the conference
 
 * **Sessions:** The individual presentations, keynotes that make up and event.
 
