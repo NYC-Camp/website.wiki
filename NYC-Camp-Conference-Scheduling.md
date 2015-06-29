@@ -34,7 +34,7 @@ The above Scheduling Components can pretty much all be setup/managed from this p
 
 Once the various Scheduling Components for a Conference have been setup, this page can be used to view the sessions that have been approved and then assigned them to the various Schedule Slots.
 
-* http://www.nyccamp.org/admin/dashboard/sessions-scheduling
+* http://www.nyccamp.org/admin/sessions-scheduling
 
 This back-end UI is created with a mix of Panels and Content panes, as is intended for back-end use only. The Schedules made of Schedule Slots are displayed on the front end of the site using different views (a mix of blocks and Entity Views Attachments depending on the circumstances).
 
